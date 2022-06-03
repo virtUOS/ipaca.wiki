@@ -15,11 +15,25 @@ A task is a concrete task that has:
 - A list of competences covered
 - A headline
 - A task type
-- Depending on the task type:
--- Text with/without gaps
--- Questions and Answers, ...
+- Depending on the task type: Text with/without gaps, Questions and Answers, ...
 * *Solution*
 * *Explanation*
+
+### Task Type 1: Single choice
+
+Presents a text and asks a question with n possible answers out of which one is correct.
+
+## Answer
+
+A possible answer to a task.
+
+- Task (ForeinKey)
+- content (Char maxlength=256)
+- correct (Boolean)
+- order (Integer) - order within the task
+- feedback (Char maxlength=512)  - feedback to display if answer has been selected
+- URL (Url) - optional link to further information
+
 
 
 ## UserModel
