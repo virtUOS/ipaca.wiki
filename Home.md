@@ -56,4 +56,30 @@ List of all past task, and whether they were solved.
           - each task has a task type
         
         - Constraint at least 2 Task Types per lesson
-      
+
+
+## Task contains
+
+- (paragraph)
+
+- Type
+  
+  - Reading
+  
+  - Grammar&Style
+  
+  - Vocabulary
+
+- Subtype/Mode:
+  
+  - single choice
+  
+  - True/False
+  
+  - cloze
+  
+  - ...
+
+- Task data
+  
+  - options etc. depending on the subtype including feedback)
