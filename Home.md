@@ -41,4 +41,19 @@ A possible answer to a task.
 Estimations of levels for each user and each competence.
 List of all past task, and whether they were solved.
 
+## Terminology
 
+- 3 three levels (+,++,+++)
+  
+  - 30 module (slots)
+    
+    - arbitrary number of lessons
+      
+      - each lessons exactly one paragraph
+        
+        - one lesson can have many task
+          
+          - each task has a task type
+        
+        - Constraint at least 2 Task Types per lesson
+      
