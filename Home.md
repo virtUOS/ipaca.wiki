@@ -45,7 +45,7 @@ List of all past task, and whether they were solved.
 
 - 3 three levels (+,++,+++)
   
-  - 30 module (slots)
+  - 10 modules per level (total = 30)
     
     - arbitrary number of lessons
       
